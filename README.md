@@ -1,6 +1,6 @@
 # QR Dine — Waiter Mode & Staff POS
 
-Role-aware, real-time front-of-house app with SSE + sound alerts for guest calls & ready orders, "My Tables" filter, dish checklists, Staff POS, Tables & QR manager, and Cashier closing.
+Role-aware, real-time front-of-house app with Supabase Auth (login, signup, magic link & callback), SSE + sound alerts for guest calls & ready orders, "My Tables" filter, dish checklists, Staff POS, Tables & QR manager, and Cashier closing.
 
 > Standalone build of `apps/staff` from the [qrdine_bd](https://github.com/MugdhoandMuntaha/qrdine_bd) monorepo. Includes bundled `@qrdine/ui` at `./packages/ui` so it installs and builds independently (e.g. on Vercel).
 
